@@ -1,4 +1,4 @@
-# 🌟 Kaviya Portfolio
+#  Kaviya Portfolio
 
 A modern, responsive full-stack personal portfolio website for **Kaviya C** — **Python Developer** with knowledge of **Artificial Intelligence and Data Science**. Built with a **React.js (Vite)** frontend and a **Django + Django REST Framework + SQLite** backend, featuring a **Navy Blue (`#14213D`)**, **Cream (`#F4EDED`)**, and **Coral (`#FF6B5B`)** visual theme, interactive project modals, resume preview/download, and a database-backed contact form.
 
@@ -12,20 +12,20 @@ A modern, responsive full-stack personal portfolio website for **Kaviya C** — 
 
 ---
 
-## 👩‍💻 About Me
+##   About Me
 
 **Kaviya C**  
 *Python Developer | Artificial Intelligence & Data Science*
 
 > Python Developer with knowledge of Artificial Intelligence and Data Science, skilled in Python, Django, Streamlit, and AI technologies. Interested in developing efficient applications and implementing AI solutions.
 
-- 🎓 **Education:** B.Tech in Artificial Intelligence and Data Science — Muthayammal Engineering College, Rasipuram, Namakkal *(Graduation: 2026 Expected)*
-- 💼 **Experience:** Front-End Intern — Refinement Software Solutions Pvt. Ltd *(Dec 2024 – Jan 2025)*
-- 🏆 **Achievement:** Consistent on LeetCode with a 20-day streak badge
+-   **Education:** B.Tech in Artificial Intelligence and Data Science — Muthayammal Engineering College, Rasipuram, Namakkal *(Graduation: 2026 Expected)*
+-   **Experience:** Front-End Intern — Refinement Software Solutions Pvt. Ltd *(Dec 2024 – Jan 2025)*
+-   **Achievement:** Consistent on LeetCode with a 20-day streak badge
 
 ---
 
-## 📖 Project Overview
+##   Project Overview
 
 This portfolio presents Kaviya C's profile, technical skills, academic background, internship experience, certifications, and projects in an interactive single-page web application connected to a Django REST backend.
 
@@ -33,7 +33,7 @@ The frontend uses centralized portfolio data (`frontend/src/data/resumeData.js`)
 
 ---
 
-## ✨ Key Features
+##   Key Features
 
 - **Responsive Sticky Navigation Bar:** Custom `KC` SVG monogram, smooth-scroll links (`Home`, `About Me`, `Projects`, `Services`, `Experience`, `Contact`), glowing Coral `Contact` CTA, and a mobile hamburger drawer (`Education`, `Certifications`, `Resume`).
 - **Hero Showcase:** Bold serif display typography, quick profile metadata chips (location, email, LinkedIn, GitHub), floating profile card with portrait photo (`/assets/profile.jpg`), `Previous Projects` scroll button, and `Download Resume` button.
@@ -49,7 +49,7 @@ The frontend uses centralized portfolio data (`frontend/src/data/resumeData.js`)
 
 ---
 
-## 🛠️ Technologies Used
+##   Technologies Used
 
 | Layer | Technology | Version / Purpose |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ The frontend uses centralized portfolio data (`frontend/src/data/resumeData.js`)
 
 ---
 
-## 🧩 Frontend and Backend Details
+##   Frontend and Backend Details
 
 ### Frontend (`frontend/`)
 - **Dev Server & Proxy:** Configured in `frontend/vite.config.js` to run on `http://localhost:5174` and proxy `/api` calls to `http://127.0.0.1:8001` (overridable via `VITE_PROXY_TARGET` or `VITE_API_BASE_URL`).
@@ -87,7 +87,7 @@ The frontend uses centralized portfolio data (`frontend/src/data/resumeData.js`)
 
 ---
 
-## 📁 Project Folder Structure
+##   Project Folder Structure
 
 ```text
 Kaviya_Portfolio/
@@ -158,7 +158,7 @@ Kaviya_Portfolio/
 
 ---
 
-## 📋 Prerequisites
+##   Prerequisites
 
 Make sure the following tools are installed on your machine:
 
@@ -168,7 +168,7 @@ Make sure the following tools are installed on your machine:
 
 ---
 
-## ⚙️ Installation and Setup Instructions
+##   Installation and Setup Instructions
 
 ### 1. Clone the Repository
 
@@ -269,7 +269,7 @@ Open **`http://localhost:5174`** in your browser. Vite automatically proxies `/a
 
 ---
 
-## 🔮 Future Enhancements
+##   Future Enhancements
 
 - Configure automated email notifications via Django SMTP whenever a new `ContactMessage` is submitted.
 - Expose dynamic API endpoints for projects, skills, and certifications to manage portfolio content directly from Django Admin.
@@ -278,7 +278,7 @@ Open **`http://localhost:5174`** in your browser. Vite automatically proxies `/a
 
 ---
 
-## 📬 Contact Information
+##   Contact Information
 
 - **Name:** Kaviya C
 - **Email:** [Kavyapriya2205@gmail.com](mailto:Kavyapriya2205@gmail.com)
@@ -289,6 +289,6 @@ Open **`http://localhost:5174`** in your browser. Vite automatically proxies `/a
 
 ---
 
-## 🔗 GitHub Repository
+##   GitHub Repository
 
 - **Project Repository:** [https://github.com/Kavyapriya2205/2.-Kaviya_Portfolio](https://github.com/Kavyapriya2205/2.-Kaviya_Portfolio)
